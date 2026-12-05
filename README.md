@@ -1,7 +1,7 @@
 # **EX. NO. 4.1: CUT SECTION OF SOLIDS**
 
-##Register Number : 26017238
-##Name : Krishna Prasath P
+## Register Number : 26017238
+## Name : Krishna Prasath P
 
 ## **AIM**
 
