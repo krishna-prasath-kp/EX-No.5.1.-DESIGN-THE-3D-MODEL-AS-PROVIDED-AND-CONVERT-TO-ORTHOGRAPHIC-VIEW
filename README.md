@@ -1,7 +1,9 @@
 # **EX. NO. 5.1: DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW**
 
 Register Number : 26017238
+
 Name : Krishna Prasath P
+
 Department : Information Technology
 
 
